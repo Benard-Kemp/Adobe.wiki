@@ -2,11 +2,11 @@ Adobe Premiere Pro is a powerful video editing software that provides a wide ran
 
 In this article, we will discuss how to use the Lumetri Color effect in [Adobe Premiere Pro](https://prf.hn/l/RmomxVJ).
 
-Step 1: Apply Lumetri Color effect to your footage. The first step is to apply the Lumetri Color effect to your footage. To do this, select the clip in the timeline and go to the Effects panel. Search for Lumetri Color and drag the effect to the clip.
+**Step 1: Apply Lumetri Color effect to your footage.** The first step is to apply the Lumetri Color effect to your footage. To do this, select the clip in the timeline and go to the Effects panel. Search for Lumetri Color and drag the effect to the clip.
 
-Step 2: Open Lumetri Color panel Once you apply the Lumetri Color effect, the Lumetri Color panel will appear in the Effects Controls panel. Click on the Lumetri Color panel to open it.
+**Step 2: Open Lumetri Color panel.** Once you apply the Lumetri Color effect, the Lumetri Color panel will appear in the Effects Controls panel. Click on the Lumetri Color panel to open it.
 
-Step 3: Adjust Basic Correction. The Basic Correction tab is the first tab in the Lumetri Color panel, and it allows you to make basic adjustments to your footage, such as exposure, contrast, highlights, shadows, and saturation. You can use the sliders to adjust the settings or use the color wheels to make precise adjustments. You can also use the Auto button to automatically adjust the settings based on the footage.
+**Step 3: Adjust Basic Correction.** The Basic Correction tab is the first tab in the Lumetri Color panel, and it allows you to make basic adjustments to your footage, such as exposure, contrast, highlights, shadows, and saturation. You can use the sliders to adjust the settings or use the color wheels to make precise adjustments. You can also use the Auto button to automatically adjust the settings based on the footage.
 
 Step 4: Adjust Creative Looks. The Creative tab in the Lumetri Color panel allows you to apply different creative looks to your footage. There are various presets available, or you can create your own look by adjusting the settings. You can also adjust the intensity of the effect by using the Intensity slider.
 
