@@ -1,7 +1,5 @@
 Adobe Premiere Pro is a powerful video editing software that provides a wide range of tools and features to create professional-quality videos. One of the most important aspects of video production is [color grading](https://en.wikipedia.org/wiki/Color_grading), and Premiere Pro comes with a built-in tool called Lumetri Color effect that makes color grading a breeze.
 
-
-
 In this article, we will discuss how to use the Lumetri Color effect in [Adobe Premiere Pro](https://prf.hn/l/RmomxVJ).
 Step 1: Apply Lumetri Color effect to your footage. The first step is to apply the Lumetri Color effect to your footage. To do this, select the clip in the timeline and go to the Effects panel. Search for Lumetri Color and drag the effect to the clip.
 Step 2: Open Lumetri Color panel Once you apply the Lumetri Color effect, the Lumetri Color panel will appear in the Effects Controls panel. Click on the Lumetri Color panel to open it.
